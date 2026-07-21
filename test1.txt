@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 testing for merge
+=======
+testing file added
+>>>>>>> new-test-branch
