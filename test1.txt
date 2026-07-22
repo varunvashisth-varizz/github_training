@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-testing for merge
-=======
+
 testing file added
->>>>>>> new-test-branch
+
+rebase test 1 - main branch
