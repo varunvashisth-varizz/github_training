@@ -1,7 +1,9 @@
 testing file added
 
+
 testing 2 
 
 trying simple workflow 
 Bad: rewriting old saves → Good: make a new save that fixes things
 Git has powerful tools to edit the past — git reset --hard, git commit --amend, git rebase
+
